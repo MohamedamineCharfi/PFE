@@ -1,0 +1,53 @@
+# Python artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.dSYM/
+
+# Virtual environment
+.venv/
+venv/
+env/
+ENV/
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+pip-wheel-metadata/
+*.egg
+
+# PyTest cache
+.pytest_cache/
+
+# MyPy cache
+.mypy_cache/
+
+# IDEs and editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Local environment variables
+.env
+.env.*
+
+# Runtime / workspace cache
+data/runtime/
+Microsoft/Windows/PowerShell/ModuleAnalysisCache/
+
+# Large datasets and processed outputs
+/data/
+/data_csv/
